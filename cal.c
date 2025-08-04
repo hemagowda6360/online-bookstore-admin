@@ -29,4 +29,31 @@
     <script src="admin.js"></script>
 </body>
 </html>
+// Admin Panel - Add Books and Manage Orders
 
+document.getElementById("bookForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const title = document.getElementById("title").value;
+    const author = document.getElementById("author").value;
+    const price = document.getElementById("price").value;
+
+    const li = document.createElement("li");
+    li.textContent = ${title} by ${author} - ₹${price};
+    document.getElementById("bookList").appendChild(li);
+
+    document.getElementById("bookForm").reset();
+});
+
+// Dummy order list
+const orders = [
+    { orderId: 1, book: "Wings of Fire", customer: "Anu" },
+    { orderId: 2, book: "Half Girlfriend", customer: "Raj" }
+];
+
+const orderList = document.getElementById("orderList");
+orders.forEach(order => {
+    const li = document.createElement("li");
+    li.textContent = Order #${order.orderId} - ${order.book} for ${order.customer};
+    orderList.appendChild(li);
+});
