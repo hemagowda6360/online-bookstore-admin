@@ -29,6 +29,7 @@
     <script src="admin.js"></script>
 </body>
 </html>
+
 // Admin Panel - Add Books and Manage Orders
 
 document.getElementById("bookForm").addEventListener("submit", function (e) {
@@ -57,3 +58,23 @@ orders.forEach(order => {
     li.textContent = Order #${order.orderId} - ${order.book} for ${order.customer};
     orderList.appendChild(li);
 });
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+form input, form button {
+    margin: 5px;
+    padding: 8px;
+}
+
+#bookList, #orderList {
+    list-style-type: none;
+    padding: 0;
+}
