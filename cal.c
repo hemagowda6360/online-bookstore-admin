@@ -77,4 +77,15 @@ form input, form button {
 #bookList, #orderList {
     list-style-type: none;
     padding: 0;
+
 }
+
+# Online Bookstore – Admin Panel
+
+## Role: Member 4 – Admin and Order Management
+
+### Features:
+- Add new books (title, author, price)
+- View added books
+- View list of customer orders (dummy data)
+
